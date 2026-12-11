@@ -2,7 +2,7 @@
 
 This GitHub repository provides the source code for all the tools we use to manage our Instagram account. Feel free to use these tools for your own account or draw inspiration from them.
 
-[Submit a photo](https://scheissparker.github.io/) or [See the posts on Instagram](https://www.instagram.com/scheissparker.kreis.nom/)
+[Submit a photo](https://scheissparker.github.io/) or [See the posts on Instagram](https://www.instagram.com/scheissparker.nds/)
 
 ### Projects
 
